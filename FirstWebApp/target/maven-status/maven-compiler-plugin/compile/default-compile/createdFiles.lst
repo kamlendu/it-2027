@@ -1,3 +1,5 @@
+servlets/FirstServlet.class
 servlets/HelloServlet.class
+servlets/FormData.class
 com/company/firstwebapp/resources/JakartaEE11Resource.class
 com/company/firstwebapp/JakartaRestConfiguration.class

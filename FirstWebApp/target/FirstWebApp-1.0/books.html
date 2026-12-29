@@ -26,7 +26,7 @@
 </head>
 <body>
 
-    <form id="bookForm" method="POST" action="BookData" >
+    <form id="bookForm" method="POST" action="FormData" >
   <h1>Book Entry Form</h1>
 
   <label class="field">Book title
@@ -75,26 +75,9 @@
    <button type="submit">Submit</button>
   <button type="reset">Reset</button>
 
-  <div id="output" aria-live="polite"></div>
+  
 </form>
 
-<script>
-  const form = document.getElementById('bookForm');
-  const output = document.getElementById('output');
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();               // stay on the same page
-    const data = new FormData(form);
-    if (!data.has('Languages')) {
-      output.textContent = 'Please select at least one language.';
-      return;
-    }
-    const names = [...new Set(data.keys())];
-    output.textContent = 'Submitted details:\n' +
-      names.map(n => n + ': ' + (data.getAll(n).join(', ') || '-')).join('\n');
-  });
-
-  form.addEventListener('reset', () => output.textContent = '');
-</script>
 </body>
 </html>
